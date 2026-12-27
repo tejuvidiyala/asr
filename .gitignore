@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+dataset/raw/
+dataset/processed/
+dataset/official_test/
+models/
+outputs/
+results/*.csv
+results/*.json
+*.pyc
